@@ -1,0 +1,171 @@
+@import 'tailwindcss';
+
+/* Keep the v3-style design tokens (colors, fonts, shadows, animations)
+   defined in tailwind.config.js — fully supported by Tailwind v4. */
+@config '../tailwind.config.js';
+
+:root {
+  --background: #ffffff;
+  --foreground: #0d1b3e;
+}
+
+@layer base {
+  /* Tailwind v4 defaults the border colour to currentColor. Preserve the
+     v3 behaviour (ink-100) so bare `border` utilities look right. Explicit
+     border-{color} utilities still override this. */
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    border-color: #e7ecf5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white text-ink-900 antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-brand-600 text-white;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Nicer focus rings for accessibility */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white;
+  }
+}
+
+@layer components {
+  .container-tight {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .container-wide {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-gold,
+  .btn-ghost,
+  .btn-white,
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-200 focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply bg-brand-600 px-6 py-3 text-white shadow-[0_8px_24px_-8px_rgba(39,77,233,0.6)] hover:bg-brand-700 hover:shadow-[0_12px_32px_-8px_rgba(39,77,233,0.7)] active:scale-[0.98];
+  }
+
+  .btn-gold {
+    @apply bg-gold-400 px-6 py-3 text-ink-900 shadow-[0_8px_24px_-8px_rgba(249,147,7,0.6)] hover:bg-gold-300 active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply border border-ink-200 bg-white px-6 py-3 text-ink-800 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700 active:scale-[0.98];
+  }
+
+  .btn-white {
+    @apply bg-white px-6 py-3 text-ink-900 hover:bg-ink-50 active:scale-[0.98];
+  }
+
+  .btn-whatsapp {
+    @apply bg-[#25D366] px-6 py-3 text-white shadow-[0_8px_24px_-8px_rgba(37,211,102,0.6)] hover:bg-[#1faa52] active:scale-[0.98];
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-ink-800;
+  }
+
+  .field,
+  .select-field {
+    @apply w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-ink-900 shadow-sm transition-colors placeholder:text-ink-400 hover:border-ink-300 focus:border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-100;
+  }
+
+  .select-field {
+    @apply appearance-none pr-11;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2343659d' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.9rem center;
+    background-size: 20px;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-brand-100 bg-brand-50 px-3.5 py-1.5 text-xs font-bold uppercase tracking-widest text-brand-700;
+  }
+
+  .card {
+    @apply rounded-3xl border border-ink-100 bg-white shadow-card;
+  }
+
+  .link-underline {
+    @apply relative font-semibold text-brand-700 after:absolute after:-bottom-0.5 after:left-0 after:h-0.5 after:w-0 after:bg-brand-600 after:transition-all after:duration-300 hover:after:w-full;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-600 via-brand-500 to-brand-400 bg-clip-text text-transparent;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-mesh {
+    background-color: #f7f9fe;
+    background-image:
+      radial-gradient(at 12% 18%, rgba(59, 108, 246, 0.14) 0px, transparent 50%),
+      radial-gradient(at 88% 8%, rgba(255, 180, 32, 0.12) 0px, transparent 50%),
+      radial-gradient(at 80% 92%, rgba(34, 197, 107, 0.1) 0px, transparent 50%);
+  }
+
+  .bg-ink-mesh {
+    background-color: #0d1b3e;
+    background-image:
+      radial-gradient(at 8% 12%, rgba(59, 108, 246, 0.35) 0px, transparent 45%),
+      radial-gradient(at 92% 22%, rgba(39, 77, 233, 0.3) 0px, transparent 45%),
+      radial-gradient(at 50% 100%, rgba(255, 180, 32, 0.14) 0px, transparent 45%);
+  }
+
+  /* Scroll-reveal base + visible states (toggled by IntersectionObserver) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+      opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
