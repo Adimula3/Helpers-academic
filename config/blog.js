@@ -11,7 +11,7 @@ export const articles = [
     slug: 'how-to-structure-an-assignment',
     title: 'How to Structure an Assignment: A Step-by-Step Guide',
     excerpt:
-      'A clear, repeatable framework for planning and structuring any academic assignment — from interpreting the brief to a polished conclusion.',
+      'A clear, repeatable framework for planning and structuring any academic assignment, from interpreting the brief to a polished conclusion.',
     category: 'Study Skills',
     readTime: '7 min read',
     date: '2026-05-18',
@@ -25,14 +25,14 @@ export const articles = [
       { type: 'h2', text: '1. Decode the brief before you write a word' },
       {
         type: 'p',
-        text: 'Every assignment begins with the brief. Read it slowly and underline the command words — “analyse”, “evaluate”, “compare”, “discuss”. These tell you what kind of thinking is expected. “Describe” asks for explanation; “critically evaluate” asks for judgement supported by evidence.',
+        text: 'Every assignment begins with the brief. Read it slowly and underline the command words, “analyse”, “evaluate”, “compare”, “discuss”. These tell you what kind of thinking is expected. “Describe” asks for explanation; “critically evaluate” asks for judgement supported by evidence.',
       },
       {
         type: 'ul',
         items: [
           'Identify the command words and what they demand.',
           'Note the word count and weighting of each section.',
-          'Check the marking criteria — this is your blueprint.',
+          'Check the marking criteria, this is your blueprint.',
           'Clarify the referencing style required.',
         ],
       },
@@ -53,9 +53,9 @@ export const articles = [
       {
         type: 'ol',
         items: [
-          'Introduction — set out the context, your argument, and how you will approach the question.',
-          'Body — one clear idea per paragraph, each supported by evidence and analysis.',
-          'Conclusion — synthesise your argument and answer the question directly. No new evidence here.',
+          'Introduction, set out the context, your argument, and how you will approach the question.',
+          'Body, one clear idea per paragraph, each supported by evidence and analysis.',
+          'Conclusion, synthesise your argument and answer the question directly. No new evidence here.',
         ],
       },
       { type: 'h3', text: 'The PEEL paragraph' },
@@ -70,7 +70,7 @@ export const articles = [
       },
       {
         type: 'p',
-        text: 'If you would like a second pair of eyes, our proofreading and editing service offers structural feedback that helps you see your work the way an examiner does — while keeping it firmly your own.',
+        text: 'If you would like a second pair of eyes, our proofreading and editing service offers structural feedback that helps you see your work the way an examiner does, while keeping it firmly your own.',
       },
     ],
   },
@@ -78,7 +78,7 @@ export const articles = [
     slug: 'harvard-referencing-guide',
     title: 'The Complete Harvard Referencing Guide for Students',
     excerpt:
-      'Master Harvard referencing with clear examples for books, journals, websites and more — plus the common mistakes that cost easy marks.',
+      'Master Harvard referencing with clear examples for books, journals, websites and more, plus the common mistakes that cost easy marks.',
     category: 'Referencing',
     readTime: '8 min read',
     date: '2026-04-29',
@@ -87,7 +87,7 @@ export const articles = [
     content: [
       {
         type: 'p',
-        text: 'Harvard referencing is one of the most widely used citation styles in the world — and one of the most common places students lose marks. This guide covers the essentials so you can reference accurately and consistently.',
+        text: 'Harvard referencing is one of the most widely used citation styles in the world, and one of the most common places students lose marks. This guide covers the essentials so you can reference accurately and consistently.',
       },
       { type: 'h2', text: 'How Harvard referencing works' },
       {
@@ -126,7 +126,7 @@ export const articles = [
         items: [
           'Inconsistent formatting between in-text citations and the reference list.',
           'Forgetting page numbers for direct quotations.',
-          'Listing references in the wrong order — the list must be alphabetical by surname.',
+          'Listing references in the wrong order, the list must be alphabetical by surname.',
           'Mixing Harvard with other styles within the same document.',
         ],
       },
@@ -158,17 +158,17 @@ export const articles = [
       { type: 'h2', text: '1. Start with a researchable question' },
       {
         type: 'p',
-        text: 'The single biggest reason proposals are sent back is a question that is too broad. “The effects of social media” is a topic, not a question. “How does daily Instagram use relate to academic procrastination among UK undergraduates?” is researchable — it is specific, measurable and bounded.',
+        text: 'The single biggest reason proposals are sent back is a question that is too broad. “The effects of social media” is a topic, not a question. “How does daily Instagram use relate to academic procrastination among UK undergraduates?” is researchable, it is specific, measurable and bounded.',
       },
       { type: 'h2', text: '2. Justify why it matters' },
       {
         type: 'p',
-        text: 'Reviewers want to see the gap your work fills. Briefly summarise what is already known, then show where the conversation stops — and how your study moves it forward.',
+        text: 'Reviewers want to see the gap your work fills. Briefly summarise what is already known, then show where the conversation stops, and how your study moves it forward.',
       },
       { type: 'h2', text: '3. Choose methods you can defend' },
       {
         type: 'p',
-        text: 'Your methodology should flow naturally from your question. Qualitative, quantitative or mixed — what matters is that your approach can actually answer what you are asking, and that you can justify your choice.',
+        text: 'Your methodology should flow naturally from your question. Qualitative, quantitative or mixed, what matters is that your approach can actually answer what you are asking, and that you can justify your choice.',
       },
       {
         type: 'callout',
@@ -199,7 +199,7 @@ export const articles = [
       { type: 'h2', text: '7. Get feedback before you submit' },
       {
         type: 'p',
-        text: 'A fresh perspective catches gaps you cannot see. Our research proposal assistance helps you refine your question, strengthen your rationale and present a proposal your supervisor can confidently approve — with the thinking and writing remaining your own.',
+        text: 'A fresh perspective catches gaps you cannot see. Our research proposal assistance helps you refine your question, strengthen your rationale and present a proposal your supervisor can confidently approve, with the thinking and writing remaining your own.',
       },
     ],
   },

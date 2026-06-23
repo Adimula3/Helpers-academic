@@ -46,7 +46,7 @@ export const whyChoose = [
   {
     icon: 'check-doc',
     title: 'Quality You Can Trust',
-    text: 'Clear feedback, careful editing and rigorous referencing — held to genuine academic standards.',
+    text: 'Clear feedback, careful editing and rigorous referencing, held to genuine academic standards.',
   },
   {
     icon: 'refresh',
@@ -56,7 +56,7 @@ export const whyChoose = [
   {
     icon: 'integrity',
     title: 'Integrity First',
-    text: 'We support your learning the right way — coaching, guidance and editing, never academic dishonesty.',
+    text: 'We support your learning the right way, coaching, guidance and editing, never academic dishonesty.',
   },
 ];
 
@@ -89,7 +89,7 @@ export const processSteps = [
   {
     number: '05',
     title: 'Receive Deliverables',
-    text: 'Get your finalised support materials, edited drafts and references — ready to take your work forward.',
+    text: 'Get your finalised support materials, edited drafts and references, ready to take your work forward.',
     icon: 'gift',
   },
 ];

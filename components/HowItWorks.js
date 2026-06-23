@@ -11,7 +11,7 @@ export default function HowItWorks({ showAll = true }) {
 
       <ol className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5 lg:gap-4">
         {steps.map((step, i) => (
-          <Reveal key={step.number} as="li" delay={i * 100} className="relative flex flex-col items-start lg:items-center lg:text-center">
+          <Reveal key={step.number} as="li" delay={i * 100} className="relative flex flex-col items-center text-center">
             <div className="relative z-10 flex h-[4.8rem] w-[4.8rem] items-center justify-center rounded-2xl border border-ink-100 bg-white shadow-soft">
               <Icon name={step.icon} className="h-7 w-7 text-brand-600" strokeWidth={1.75} />
               <span className="absolute -right-2 -top-2 flex h-7 w-7 items-center justify-center rounded-full bg-brand-600 text-xs font-bold text-white shadow-[0_4px_12px_-4px_rgba(39,77,233,0.8)]">
@@ -19,7 +19,7 @@ export default function HowItWorks({ showAll = true }) {
               </span>
             </div>
             <h3 className="mt-5 text-base font-bold text-ink-900">{step.title}</h3>
-            <p className="mt-1.5 max-w-[15rem] text-sm leading-relaxed text-ink-500">{step.text}</p>
+            <p className="mt-1.5 max-w-[18rem] text-sm leading-relaxed text-ink-500">{step.text}</p>
           </Reveal>
         ))}
       </ol>

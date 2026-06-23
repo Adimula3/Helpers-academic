@@ -2,7 +2,7 @@ import { site } from '@/config/site';
 
 export default function manifest() {
   return {
-    name: `${site.name} — ${site.tagline}`,
+    name: `${site.name}: ${site.tagline}`,
     short_name: site.name,
     description: site.description,
     start_url: '/',

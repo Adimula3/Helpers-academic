@@ -11,7 +11,7 @@ export const testimonials = [
     role: "Master's, Public Health",
     rating: 5,
     quote:
-      'The dissertation support was a turning point. My consultant helped me sharpen my research question and structure my methodology chapter — I finally understood how it all fit together.',
+      'The dissertation support was a turning point. My consultant helped me sharpen my research question and structure my methodology chapter, I finally understood how it all fit together.',
     accent: 'brand',
   },
   {

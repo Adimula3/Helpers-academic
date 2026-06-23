@@ -24,7 +24,7 @@ const fraunces = localFont({
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — ${site.tagline}`,
+    default: `${site.name}: ${site.tagline}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -41,7 +41,7 @@ export const metadata = {
   applicationName: site.name,
   authors: [{ name: site.name }],
   openGraph: {
-    title: `${site.name} — ${site.tagline}`,
+    title: `${site.name}: ${site.tagline}`,
     description: site.description,
     url: site.url,
     siteName: site.name,
@@ -50,7 +50,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${site.name} — ${site.tagline}`,
+    title: `${site.name}: ${site.tagline}`,
     description: site.description,
   },
   robots: {

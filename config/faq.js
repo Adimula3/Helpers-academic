@@ -5,11 +5,11 @@
 export const faqs = [
   {
     q: 'Is using Helpers allowed by my university?',
-    a: 'Helpers provides academic support, coaching, research guidance, proofreading and editing — much like a writing centre, study skills service or private tutor. We help you learn and improve your own work. We do not provide work to be submitted as your own. We always recommend you follow your institution’s academic integrity policy.',
+    a: 'Helpers provides academic support, coaching, research guidance, proofreading and editing, much like a writing centre, study skills service or private tutor. We help you learn and improve your own work. We do not provide work to be submitted as your own. We always recommend you follow your institution’s academic integrity policy.',
   },
   {
     q: 'What exactly do you provide?',
-    a: 'We provide guidance, structure, feedback, research support, proofreading, editing, referencing assistance and academic coaching. Think of us as a mentor who helps you understand the task, strengthen your skills and improve your drafts — while you remain the author of your work.',
+    a: 'We provide guidance, structure, feedback, research support, proofreading, editing, referencing assistance and academic coaching. Think of us as a mentor who helps you understand the task, strengthen your skills and improve your drafts, while you remain the author of your work.',
   },
   {
     q: 'How does the instant quote calculator work?',
@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: 'How quickly can you help?',
-    a: 'Our support is available 24/7. Turnaround depends on the scope and deadline you select — we support deadlines from 24 hours up to several weeks. Shorter deadlines are reflected in the quote estimate.',
+    a: 'Our support is available 24/7. Turnaround depends on the scope and deadline you select, we support deadlines from 24 hours up to several weeks. Shorter deadlines are reflected in the quote estimate.',
   },
   {
     q: 'Is my information kept confidential?',

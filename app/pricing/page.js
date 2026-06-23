@@ -26,11 +26,11 @@ const factors = [
 // A few illustrative scenarios, priced live from the config.
 const examples = [
   { label: 'Essay (or coursework / report)', sample: { assignmentType: 'essay', deadline: '14d', wordCount: 2000 } },
-  { label: 'Essay — urgent turnaround', sample: { assignmentType: 'essay', deadline: '5d', wordCount: 2000 } },
+  { label: 'Essay (urgent turnaround)', sample: { assignmentType: 'essay', deadline: '5d', wordCount: 2000 } },
   { label: 'Assignment over 3,000 words', sample: { assignmentType: 'assignment', deadline: '5d', wordCount: 4000 } },
   { label: 'Research Proposal (flat fee)', sample: { assignmentType: 'research-proposal', deadline: '14d', wordCount: 2000 } },
   { label: 'Dissertation', sample: { assignmentType: 'dissertation', deadline: '14d', wordCount: 10000 } },
-  { label: 'Dissertation — urgent', sample: { assignmentType: 'dissertation', deadline: '3d', wordCount: 10000 } },
+  { label: 'Dissertation (urgent)', sample: { assignmentType: 'dissertation', deadline: '3d', wordCount: 10000 } },
   { label: 'Dissertation Chapter', sample: { assignmentType: 'dissertation-chapter', deadline: '14d', wordCount: 2500 } },
   { label: 'Proofreading (up to 5,000 words)', sample: { assignmentType: 'proofreading', deadline: '7d', wordCount: 3000 } },
   { label: 'Editing (flat fee)', sample: { assignmentType: 'editing', deadline: '14d', wordCount: 3000 } },

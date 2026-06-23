@@ -11,7 +11,7 @@ export const services = [
     title: 'Assignment Guidance',
     short:
       'Structured guidance to help you plan, research and approach assignments with confidence.',
-    long: 'Our academic mentors help you break down assignment briefs, build a clear structure, and develop a credible argument. You receive frameworks, planning support and constructive feedback so you understand the “why” behind every step — not just the “what”.',
+    long: 'Our academic mentors help you break down assignment briefs, build a clear structure, and develop a credible argument. You receive frameworks, planning support and constructive feedback so you understand the “why” behind every step, not just the “what”.',
     points: [
       'Brief and marking-criteria interpretation',
       'Essay and assignment structure planning',
@@ -25,7 +25,7 @@ export const services = [
     title: 'Dissertation Support',
     short:
       'End-to-end assistance across every chapter of your dissertation or thesis journey.',
-    long: 'From topic selection to final submission, our consultants support you chapter by chapter. We help you scope a researchable question, design a sound methodology, and present findings clearly — all while you remain firmly in the driving seat of your own work.',
+    long: 'From topic selection to final submission, our consultants support you chapter by chapter. We help you scope a researchable question, design a sound methodology, and present findings clearly, all while you remain firmly in the driving seat of your own work.',
     points: [
       'Topic refinement and research questions',
       'Methodology and research-design guidance',
@@ -81,7 +81,7 @@ export const services = [
     title: 'Referencing & Formatting',
     short:
       'Get citations and formatting right across Harvard, APA, MLA, OSCOLA and more.',
-    long: 'Referencing should never cost you marks. We help you cite sources accurately, build reference lists, and format documents to your institution’s exact requirements — across every major referencing style.',
+    long: 'Referencing should never cost you marks. We help you cite sources accurately, build reference lists, and format documents to your institution’s exact requirements, across every major referencing style.',
     points: [
       'In-text citations and reference lists',
       'Harvard, APA, MLA, OSCOLA, IEEE, Vancouver',
@@ -109,7 +109,7 @@ export const services = [
     title: 'Report Structuring',
     short:
       'Structure technical, business and lab reports for clarity and impact.',
-    long: 'Reports follow conventions that differ from essays. We help you organise sections logically — from executive summaries to recommendations — so your analysis is clear, professional and easy for examiners to follow.',
+    long: 'Reports follow conventions that differ from essays. We help you organise sections logically, from executive summaries to recommendations, so your analysis is clear, professional and easy for examiners to follow.',
     points: [
       'Section and heading structure',
       'Executive summaries and abstracts',
